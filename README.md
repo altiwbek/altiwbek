@@ -1,8 +1,5 @@
 ## Hi there 👋
 
-
-# Altyn Andrakmanov
-
 **Senior Ruby on Rails engineer, ~9 years, backend-focused.** Independent contractor based in Bishkek, working remotely with teams in the US, UK, and Europe. Russian / English.
 
 I build and maintain production Rails applications — the kind with real data volume, background processing, and third-party integrations that have to keep working. Most of my work is backend and full-stack on the Rails side.
